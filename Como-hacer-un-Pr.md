@@ -44,6 +44,13 @@ Le damos a merge, **si tenemos dudas preguntamos antes de subir el cambio**. Con
 
 <img width="920" height="652" alt="image" src="https://github.com/user-attachments/assets/aedf5201-0b34-43e1-baa4-c15489ad6576" />
 
+### -6 
+Aceptamos y comentamos el merge, en este caso todos tenemos permisos de todo proque somos 3 y tenemos permisos de merge, pero si no tendriamos que esperar a que alguien lo acepte: 
+
+<img width="883" height="397" alt="image" src="https://github.com/user-attachments/assets/14081617-995f-4309-b58e-81de48bae9ae" />
+
+
+
 ### Gracias por leer suerte 
 <img width="736" height="755" alt="fuerzaLeona" src="https://github.com/user-attachments/assets/c93fd97d-3832-4a14-996f-3eb61b41880b" />
 
