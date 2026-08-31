@@ -8,7 +8,7 @@
 Ejemplo: 
   ejemplo: 
 
-```TypeScript
+```json
   {
   "type": "module",
   "main": "dist/app.js",
