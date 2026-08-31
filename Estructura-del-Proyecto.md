@@ -1,5 +1,6 @@
 # Estructura
 
+```bash
 src/
 ├─ app.ts /app principal
 ├─ config  
@@ -12,4 +13,5 @@ src/
 ├─ controllers/ → recibe req/res, valida input, llama al service, arma la respuesta
 ├─ services/ → lógica de negocio (cálculos, validaciones)
 ├─ assets
-index.css --> esto va a ser para el tailwind
+index.css --> esto va a ser para el tailwin
+``` 
