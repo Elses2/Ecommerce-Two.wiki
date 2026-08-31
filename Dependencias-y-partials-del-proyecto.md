@@ -8,6 +8,7 @@
 Ejemplo: 
   ejemplo: 
 
+```TypeScript
   {
   "type": "module",
   "main": "dist/app.js",
@@ -19,7 +20,7 @@ Ejemplo:
     "build": "tsc && npm run build:css && cpx \"src/views/**/*.ejs\" dist/views",
     "start": "node dist/app.js"
   }
-
+``` 
 
 ## Partials:
 
