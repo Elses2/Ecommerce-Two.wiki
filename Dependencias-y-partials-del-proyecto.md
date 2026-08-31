@@ -24,7 +24,9 @@ Ejemplo:
 ## Partials:
 
 1- Header
+
 2- Footer
+
 3- Listado de categorías
 
 <img width="481" height="56" alt="image(1)" src="https://github.com/user-attachments/assets/b5019396-1356-410f-818f-9128483fbf3c" />
