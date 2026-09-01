@@ -1,4 +1,5 @@
 ## Dependencias
+- layers         --> para inyectar los partials en las pages, esto es muy necesario para poder inyectar los HEADER FOOTER y demas 
 - tailwind       --> Nos ahorramos los css, mas limpio
 - path           --> Path absolutos.
 - swager         --> Ser capaz de ver el contrato api rest en tiempo real, de esa forma podran saber exactamente como usarlos
