@@ -2,16 +2,19 @@
 
 ```bash
 src/
-├─ app.ts /app principal
-├─ config  
-│ └─ database.ts -->Aca se inicializa la db
-├─ models/ -->Entities y models
-├─ dtos/ -->
-├─ repositories/ -->
-------├─ usuario.repo.ts # Aquí van los INSERT, SELECT, etc.
-├─ routes/ -->define las rutas y llama al controller
-├─ controllers/ → recibe req/res, valida input, llama al service, arma la respuesta
-├─ services/ → lógica de negocio (cálculos, validaciones)
-├─ assets
-index.css --> esto va a ser para el tailwin
+├── app.ts                          # App principal
+├── config/
+│   └── database.ts                 # Inicialización de la DB
+├── models/                         # Entities y models
+├── dtos/                           # Data Transfer Objects
+├── repositories/
+│   └── usuario.repo.ts             # INSERT, SELECT, etc.
+├── routes/                         # Define las rutas y llama al controller
+├── controllers/                    # Recibe req/res, valida input, llama al service
+├── services/                       # Lógica de negocio (cálculos, validaciones)
+├── assets/                         # Recursos estáticos
+└── views/
+    ├── partials/                   # Componentes reutilizables
+    ├── pages/                      # Vistas principales
+    └── style.css                   # Tailwind CSS
 ``` 
