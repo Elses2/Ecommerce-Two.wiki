@@ -32,3 +32,5 @@ Ejemplo:
 3- Listado de categorías
 
 <img width="481" height="56" alt="image(1)" src="https://github.com/user-attachments/assets/b5019396-1356-410f-818f-9128483fbf3c" />
+
+no se si este ultimo es considerado un hero, pero yo le nombre categories.ejs ya fue :v 
