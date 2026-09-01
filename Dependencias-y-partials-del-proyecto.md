@@ -5,6 +5,7 @@
 - swager         --> Ser capaz de ver el contrato api rest en tiempo real, de esa forma podran saber exactamente como usarlos
 - watch tailwing --> Es como el tsx o nodeamon que me permite ver los cambios en tiempo real, pero para tailwind
 - concurrently   --> Para poder correr 2 procesos con una mismo comando y terminal: watchtailwing y tsx
+- routes         --> para las rutas 
 
 Ejemplo: 
   ejemplo: 
