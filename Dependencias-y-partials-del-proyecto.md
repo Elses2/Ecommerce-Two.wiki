@@ -7,23 +7,6 @@
 - concurrently   --> Para poder correr 2 procesos con una mismo comando y terminal: watchtailwing y tsx
 - routes         --> para las rutas 
 
-Ejemplo: 
-  ejemplo: 
-
-```json
-  {
-  "type": "module",
-  "main": "dist/app.js",
-  "scripts": {
-    "dev:ts": "tsx --watch src/app.ts",
-    "dev:css": "npx tailwindcss -i ./src/index.css -o ./public/css/style.css --watch",
-    "dev": "concurrently \"npm run dev:ts\" \"npm run dev:css\"",
-    "build:css": "npx tailwindcss -i ./src/index.css -o ./dist/public/css/style.css --minify",
-    "build": "tsc && npm run build:css && cpx \"src/views/**/*.ejs\" dist/views",
-    "start": "node dist/app.js"
-  }
-``` 
-
 ## Partials:
 
 1- Header
