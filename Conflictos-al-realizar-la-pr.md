@@ -1,1 +1,1 @@
-# Te dio un error cuando quiciste hacer un push o un pull? No te preocupes aca te dejo algunos ejemplo y como solucionarlos
+# Te dio un error cuando quisiste hacer un push o un pull? No te preocupes aca te dejo algunos ejemplo y como solucionarlos
