@@ -18,3 +18,37 @@ src/
     ├── pages/                      # Vistas principales
     └── style.css                   # Tailwind CSS
 ``` 
+
+```bash
+src
+|-- app.ts
+|-- config
+|-- controllers
+|-- dtos
+|-- models
+|-- repositories
+|-- routes
+|   |-- api
+|   |   |-- auth.routes.ts
+|   |   |-- cart.routes.ts
+|   |   |-- categories.routes.ts
+|   |   |-- orders.routes.ts
+|   |   `-- products.routes.ts
+|   |-- index.routes.ts
+|   `-- pages.routes.ts
+|-- services
+|   `-- middlewares
+`-- views
+    |-- pages
+    |   |-- cart.ejs
+    |   |-- checkout.ejs
+    |   |-- index.ejs
+    |   |-- login.ejs
+    |   |-- products.ejs
+    |   `-- register.ejs
+    |-- partials
+    |   |-- categories.ejs
+    |   |-- footer.ejs
+    |   `-- header.ejs
+    `-- styles.css
+```
