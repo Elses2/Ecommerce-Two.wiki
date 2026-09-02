@@ -30,7 +30,7 @@ una vez ahi observaremos que nos muestra 2 ramas:     ***base*** y ***compare***
 
 <img width="1363" height="542" alt="image" src="https://github.com/user-attachments/assets/c269789f-c6f1-44a0-bdb4-41e66497bc47" />
 
-Ahi les mostrara las diferencias que tienen esas dos ramas y ahi **Podremos identificar si hay colisiones** (link:conflictos merge)
+Ahi les mostrara las diferencias que tienen esas dos ramas y ahi **Podremos identificar si hay colisiones** [conflictos merge](https://github.com/Elses2/Ecommerce-Two/wiki/Conflictos-al-realizar-la-pr)
 Caso le damos a create pull request.
 
 ### -4
