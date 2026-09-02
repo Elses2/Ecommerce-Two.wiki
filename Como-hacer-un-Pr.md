@@ -2,8 +2,8 @@
 ### -1
 Acordate de hacer:
 ```java
-git add .
-git commit -m "Tus cambios"
+git add cambio
+git commit -m "Cambio que hice"
 ```
 ### -2
 Actualizamos los cambios del sprint donde estemos trabajando    (ya cambiare el nombre de la rama que lo puse con g ;v )
