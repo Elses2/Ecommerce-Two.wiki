@@ -8,7 +8,8 @@ src/
 │   ├── pages/
 │   │   └── pages.controller.ts     # todos los res.render() (una página, un método)
 │   └── api/
-│       └── cart.controller.ts      # único API real por ahora: res.json()
+│       └── cart.controller.ts      # para manejar ajax de cart: res.json()
+            products.controller.ts  # para manejar ajax de products (busqueda)
 ├── services/
 │   ├── category.service.ts
 │   ├── product.service.ts
@@ -30,9 +31,10 @@ src/
 ├── routes/
 │   ├── index.routes.ts             # junta pages.routes + api/index
 │   ├── pages.routes.ts
-│   └── api/
+│   └── api/                        # Aca lo usamos para los ajax
 │       ├── index.routes.ts         # junta todos los routers de /api
-│       └── cart.routes.ts          # único que existe por ahora
+│       └── cart.routes.ts          # Ajax para +- quitar del carrito       
+│       └── products.routes.ts      #vuelve, pero SOLO para búsqueda/filtro    
 ├── views/
 │   ├── layout.ejs
 │   ├── pages/
