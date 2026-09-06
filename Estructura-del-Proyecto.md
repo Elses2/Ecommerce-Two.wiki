@@ -48,7 +48,7 @@ src/
 │       ├── header.ejs
 │       ├── footer.ejs
 │       ├── categories.ejs
-│       └── hero.ejs                # lo mencionaste antes, faltaba en el árbol
+│       └── hero.ejs                
 └── styles.css
 
 ```
