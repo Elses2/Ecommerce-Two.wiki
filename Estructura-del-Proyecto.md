@@ -9,7 +9,7 @@ src/
 │   │   └── pages.controller.ts     # todos los res.render() (una página, un método)
 │   └── api/
 │       └── cart.controller.ts      # para manejar ajax de cart: res.json()
-            products.controller.ts  # para manejar ajax de products (busqueda)
+│       └── products.controller.ts  # para manejar ajax de products (busqueda)
 ├── services/
 │   ├── category.service.ts
 │   ├── product.service.ts
