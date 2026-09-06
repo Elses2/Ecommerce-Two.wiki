@@ -1,6 +1,16 @@
-# Todo lo de abajo esta mal saludos 
-# CONTRATO API REST  (despues lo mejoro poniendole, las responses y dando una descripcion)
 
+
+## AJAX del carrito para /cart.ejs esto es para no andar recargando.
+
+Acción	Método HTTP
+Agregar producto al carrito	POST /api/cart/items
+Cambiar cantidad	PATCH /api/cart/items/:id
+Quitar producto	DELETE /api/cart/items/:id
+Ver carrito	GET /api/cart
+
+
+
+# LO de abajo lo tengo que pasar a service porque esto es monolitico no tiene sentido hacer un contrato api rest 
 **CATEGORIAS**: 
 ```sql
 GET  /api/categories                        → lista todas las categorías
