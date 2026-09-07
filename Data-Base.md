@@ -30,7 +30,7 @@ CREATE TABLE IF NOT EXISTS products (
     price REAL NOT NULL
 );
 
--- La tabla intermedia para resolver tu relación N:M entre Categories y Products
+-- Relación N:M productos <-> categorías
 CREATE TABLE IF NOT EXISTS product_categories (
     product_id INTEGER,
     category_id INTEGER,
@@ -46,7 +46,7 @@ CREATE TABLE IF NOT EXISTS orders (
     FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE RESTRICT
 );
 
--- Aquí guardas el precio individual congelado (unit_price) sin atributos derivados
+-- unit_price queda "congelado" al momento de la compra (no recalcular contra products.price)
 CREATE TABLE IF NOT EXISTS order_items (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     order_id INTEGER NOT NULL,
