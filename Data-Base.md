@@ -59,5 +59,5 @@ CREATE TABLE IF NOT EXISTS order_items (
 ``` 
 
 ### Dato 
-Aca faltan algunos atributos derivados que se calcularan o en la api o en una vista cuando la tengamos que usar lo modificamos en el acto. 
+Los atributos derivados se caluculan en los services mirar spect completa ahi se especifica. 
 
