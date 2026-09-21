@@ -1,7 +1,7 @@
 ## Modelo Entidad relacion de la db 
 
 
-<img width="1517" height="718" alt="diagrama entidad-relacion db" src="https://github.com/user-attachments/assets/7544367e-ed52-44b9-9e9c-7e41c026b1ab" />
+![diagrama entidad relacion](https://github.com/user-attachments/assets/7544367e-ed52-44b9-9e9c-7e41c026b1ab)
 
 
 ## Esquema en sql lite
