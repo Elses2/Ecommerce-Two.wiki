@@ -1,4 +1,4 @@
-<html><head></head><body><h1>PROMPT BASE — Flujo de trabajo para cada cambio del proyecto</h1>
+<html><head></head><body><h1>Flujo de trabajo para cada cambio del proyecto</h1>
 <blockquote>
 <p>Este documento define <strong>cómo debes trabajar cada vez que te pido agregar,
 modificar o eliminar una funcionalidad</strong>. Es obligatorio seguirlo completo,
