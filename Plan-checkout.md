@@ -2,7 +2,6 @@
 
 > **Para el agente que implementa.** Leé este documento completo antes de tocar código.
 > **Fuente de verdad del proyecto:** `spectsEccomerce/SPEC.md` (citar como `(spec §X.Y)` en JSDoc).
-> **Reemplaza** al plan anterior `CHECKOUT-PLAN.md` generado por Copilot, que tenía errores de diseño (ver "Decisiones").
 > **Rama sugerida:** `feat/checkout` desde `dev`. **Un PR**, commits por fase.
 
 ---
