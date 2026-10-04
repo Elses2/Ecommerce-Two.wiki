@@ -1,1 +1,0 @@
-# Te dio un error cuando quisiste hacer un push o un pull? No te preocupes aca te dejo algunos ejemplos y como solucionarlos
